@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0e1620">
+    <title>الدفع</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <!-- ================= HEADER ================= -->
+        <header class="head">
+            <span class="head-icon"><i class="fa-solid fa-shield-halved"></i></span>
+            <h1>الدفع</h1>
+            <p>اختار طريقة الدفع المناسبة ليك</p>
+        </header>
+
+        <!-- ================= PAYMENT OPTIONS ================= -->
+        <section class="options">
+
+            <a href="https://ipn.eg/S/remon705/instapay/26m1sv" target="_blank" rel="noopener noreferrer" class="pay-card instapay">
+                <span class="pay-icon"><i class="fa-solid fa-bolt"></i></span>
+                <span class="pay-text">
+                    <span class="pay-name">إنستاباي</span>
+                    <span class="pay-sub" dir="ltr">remon705</span>
+                </span>
+                <span class="pay-arrow"><i class="fa-solid fa-chevron-left"></i></span>
+            </a>
+
+            <div class="pay-card vodafone has-copy">
+                <a href="http://vf.eg/vfcash?id=mt&amp;qrId=yh6hgR" target="_blank" rel="noopener noreferrer" class="pay-main">
+                    <span class="pay-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                    <span class="pay-text">
+                        <span class="pay-name">فودافون كاش</span>
+                        <span class="pay-sub">حوّل من محفظتك مباشرة</span>
+                    </span>
+                    <span class="pay-arrow"><i class="fa-solid fa-chevron-left"></i></span>
+                </a>
+
+                <div class="copy-row">
+                    <div class="copy-number">
+                        <span class="copy-label">أو حوّل على الرقم</span>
+                        <span class="copy-value" dir="ltr">01225912080</span>
+                    </div>
+                    <button type="button" class="copy-btn" data-copy="01225912080" aria-label="نسخ الرقم">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>نسخ</span>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <p class="note"><i class="fa-solid fa-lock"></i> اضغط على الطريقة اللي تناسبك لإتمام الدفع</p>
+
+    </main>
+
+    <!-- ================= COPY TOAST ================= -->
+    <div id="toast" class="toast" role="status" aria-live="polite">تم نسخ الرقم</div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="script.js"></script>
+
+</body>
+</html>
